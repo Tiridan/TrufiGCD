@@ -1,4 +1,4 @@
-﻿-- TrufiGCD stevemyz@gmail.com
+﻿﻿-- TrufiGCD stevemyz@gmail.com
 
 --sizeicon = 30 
 --speed = sizeicon /1.6 --скорость перемотка
@@ -558,6 +558,7 @@ function TrufiGCDAddonLoaded(self, event, ...)
 			TrGCDClear(12) 
 			if (TrGCDQueueOpt[12].enable) then TrGCDPlayerTarFocDetect(12) end
 		end)
+		TrGCDLoadSettings() -- DirtyHack fixing OnLoad settings import w/o checks
 	end
 end
 
